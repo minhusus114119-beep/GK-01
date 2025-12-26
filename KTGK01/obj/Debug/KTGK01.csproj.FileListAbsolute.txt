@@ -1,0 +1,16 @@
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.csproj.AssemblyReference.cache
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\De02.frmSanpham.resources
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.Properties.Resources.resources
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.csproj.GenerateResource.cache
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.csproj.CoreCompileInputs.cache
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\KTGK01.exe.config
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\KTGK01.exe
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\KTGK01.pdb
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\EntityFramework.dll
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\EntityFramework.xml
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.csproj.Up2Date
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.exe
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.pdb
+C:\Users\LapCuaMinh\source\repos\KTGK01\KTGK01\obj\Debug\KTGK01.exe.config
